@@ -7,22 +7,29 @@ This project is open source and ***still in beta phase***, possible bugs can be 
 I have developed Kreator Frame Dashboard solo, with a lot of effort and dedication, for all who wish to utilize it, provided they respect the rights established in the project's license. ***Users are welcome to contribute to its development, fostering a collaborative environment while upholding the rights outlined in the project's license.***
 
 
-<!------------------ [#####################] ------------------>
+## Installation and configuration process
 
-# Support
+Here you can find the step by step to set up the project locally and use it, don't be scared! you should make few changes :smile: 
 
-If you like this project and want to support me to continue maintaining it or to extend, modify or update parts of it, consider sponsoring the cause, this project is for everyone and you can use it whenever you need it.
+1. [HOME](https://github.com/LuisGamas/kreator_frame/wiki)
 
-<a href="https://www.buymeacoffee.com/luisgamas"><img src="https://raw.githubusercontent.com/LuisGamas/buttons-design/main/buy-me-a-coffe.png" width="250" /></a>
+1. [Support and Demo](https://github.com/LuisGamas/kreator_frame/wiki/Support-and-Demo)
 
-<a href="https://www.paypal.com/donate/?hosted_button_id=NYCR5M6QHZ7JC"><img src="https://raw.githubusercontent.com/LuisGamas/buttons-design/main/paypal_donations.png" width="250" /></a>
+1. [Installation and Setup](https://github.com/LuisGamas/kreator_frame/wiki/Installation-and-Setup)
 
-***Thank you for your support, this is very important to me*** 🎉
+1. [Editing the Project](https://github.com/LuisGamas/kreator_frame/wiki/Editing-the-Project)
 
+1. [Adding widgets](https://github.com/LuisGamas/kreator_frame/wiki/Adding-widgets)
 
-<!------------------ [#####################] ------------------>
-# Demo
+1. [Change the name of the package](https://github.com/LuisGamas/kreator_frame/wiki/Change-the-name-of-the-package)
 
-You can try and use the **Kreator Frame Dashboard** app before you have to set up this whole project on your PC, consider downloading it directly from Google Play and leave your rating as it helps me improve my ratings and encourages me to continue with this work.
+1. [Change the name of the app](https://github.com/LuisGamas/kreator_frame/wiki/Change-the-name-of-the-app)
 
-<a href='https://play.google.com/store/apps/details?id=io.github.luisgamas.kreator_frame&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width=250 /></a>
+1. [Change the app icon](https://github.com/LuisGamas/kreator_frame/wiki/Change-the-app-icon)
+
+1. [Change the splash screen](https://github.com/LuisGamas/kreator_frame/wiki/Change-the-splash-screen)
+
+1. [Running the Project for testing](https://github.com/LuisGamas/kreator_frame/wiki/Running-the-Project-for-testing)
+
+1. [Build and release an Android app](https://github.com/LuisGamas/kreator_frame/wiki/Build-and-release-an-Android-app)
+
