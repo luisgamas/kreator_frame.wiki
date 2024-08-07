@@ -1,0 +1,1 @@
+Copyright © Luis Gamas - Kreator Frame 2022. This project is licensed under the Mozilla Public License 2.0 (MPL 2.0).
