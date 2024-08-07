@@ -1,5 +1,3 @@
-# Installation and Setup
-
 ### Prerequisites:
 
  - Ensure you have Flutter and Dart installed on your system. If not, follow the official installation instructions [here](https://docs.flutter.dev/get-started/install).
