@@ -1,38 +1,52 @@
+# Editing the Project
 
-> [!TIP]
-> _After each change you make be sure to save your progress, you can use CTRL + S to make or from your editor menu._
+Once you have the project set up, follow these steps to configure your personal data, API links, and dashboard settings.
 
+### 🔑 Environment Variables (.env)
 
-### Variables:
+The project uses environment variables to manage sensitive data and external links. **The project will not compile without a valid `.env` file.**
 
-> [!IMPORTANT]
-> Before starting the project it is necessary to provide the environment variables, without this the project will not compile. ***In case you don't want to add wallpapers to your app or any social network just change the link you see there for the word NA***.
+1.  **Locate the Template**: Find the `.env.template` file in the project root.
+2.  **Create your .env**: Copy and paste `.env.template` in the same directory and rename the copy to `.env`.
+3.  **Fill the Data**: Open the `.env` file and provide your information for each variable.
+    > [!TIP]
+    > If you don't want to include a specific social network or wallpaper source, set its value to `NA`.
 
-#### JSON Example
+---
 
-To add the wallpapers you need to do it in a JSON format suitable for the project, for this you can use as an example this format
+### 🖼️ Wallpaper JSON Format
 
-```
+If you are hosting your own wallpapers, they must be formatted in a specific JSON structure. Here is an example of how each entry should look:
+
+```json
 {
   "wallpapers": [
     {
-      "name": "Fantasy Fall Nature Scenery with Small House and a Tree",
+      "name": "Fantasy Fall Nature Scenery",
       "author": "Viktor Hanacek",
-      "url": "https://i0.wp.com/picjumbo.com/wp-content/uploads/fantasy-fall-nature-scenery-with-small-house-and-a-tree-free-photo.jpg?w=2210&quality=100",
-      "copyright": "Made with ♥ in 2013-2024 picjumbo, a project by Viktor Hanacek."
+      "url": "https://example.com/image1.jpg",
+      "copyright": "© 2024 Your Project Name"
     },
     {
-      "name": "Church of Saint John in Ranui, Italy Free Photo",
-      "author": "Viktor Hanacek",
-      "url": "https://i0.wp.com/picjumbo.com/wp-content/uploads/church-of-saint-john-in-ranui-italy-free-photo.jpg?w=2210&quality=100",
-      "copyright": "Made with ♥ in 2013-2024 picjumbo, a project by Viktor Hanacek."
+      "name": "Mountain Landscape",
+      "author": "Author Name",
+      "url": "https://example.com/image2.jpg",
+      "copyright": "© 2024 Your Project Name"
     }
   ]
 }
 ```
 
+---
 
- - Copy the `.env.template` file and paste into the same path
- - Rename the file to `.env`
- - Aggregates the required data in each variable
- - Go to -> `android/app/src/main/res/values/config.xml` and add your app data ***(This data is necessary for the Kustom Engine app to be able to display the name of your app and a short description)***
+### ⚙️ Kustom Engine Configuration
+
+To ensure the Kustom Engine (KWGT/KLWP) correctly identifies your app, you must update the configuration file:
+
+1.  Navigate to: `android/app/src/main/res/values/config.xml`.
+2.  Update the fields with your app's name and description. This ensures that when users use your widgets, they see your branding in the Kustom app.
+
+---
+
+> [!TIP]
+> Use `Ctrl + S` frequently to save your changes in VS Code.

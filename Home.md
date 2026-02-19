@@ -1,35 +1,37 @@
 # Kreator Frame Dashboard
 
-Kreator Frame Dashboard is a Flutter-based project created to share your widget and wallpaper packs compatible with Kustom Apps (KWGT & KWLP) and share them on the Play Store.
+Welcome to the **Kreator Frame Dashboard** wiki! 
 
-This project is open source and ***still in beta phase***, possible bugs can be found but it means that they can be solved with proper identification of them.
+Kreator Frame Dashboard is a modern, Flutter-based dashboard designed for creators to share their widget and wallpaper packs compatible with Kustom Apps (KWGT & KLWP). This project provides a ready-to-use template to showcase your creations and publish them on the Google Play Store.
 
-I have developed Kreator Frame Dashboard solo, with a lot of effort and dedication, for all who wish to utilize it, provided they respect the rights established in the project's license. ***Users are welcome to contribute to its development, fostering a collaborative environment while upholding the rights outlined in the project's license.***
+> [!IMPORTANT]
+> This project is currently in its **Beta phase**. While functional, you may encounter bugs. Contributions and bug reports are highly encouraged to help improve the project for everyone.
 
+---
 
-## Installation and configuration process
+## 🚀 Getting Started
 
-Here you can find the step by step to set up the project locally and use it, don't be scared! you should make few changes :smile: 
+Follow the step-by-step guide below to set up, customize, and publish your own dashboard.
 
-1. [HOME](https://github.com/LuisGamas/kreator_frame/wiki)
+### 1. Setup & Installation
+* [Installation and Setup](Installation-and-Setup) — Prepare your environment and clone the project.
+* [Editing the Project](Editing-the-Project) — Configure environment variables and basic settings.
+* [Adding Widgets & Wallpapers](Adding-widgets) — Import your Kustom files and assets.
 
-1. [Support and Demo](https://github.com/LuisGamas/kreator_frame/wiki/Support-and-Demo)
+### 2. Customization
+* [Change Package Name](Change-the-name-of-the-package) — Unique identifier for the Play Store.
+* [Change App Name](Change-the-name-of-the-app) — What users see on their home screen.
+* [Change App Icon](Change-the-app-icon) — Brand your application visually.
+* [Change Splash Screen](Change-the-splash-screen) — Customize the initial launch screen.
 
-1. [Installation and Setup](https://github.com/LuisGamas/kreator_frame/wiki/Installation-and-Setup)
+### 3. Testing & Deployment
+* [Running for Testing](Running-the-Project-for-testing) — Verify your changes on a device or emulator.
+* [Build and Release](Build-and-release-an-Android-app) — Sign your APK/App Bundle and prepare for release.
 
-1. [Editing the Project](https://github.com/LuisGamas/kreator_frame/wiki/Editing-the-Project)
+---
 
-1. [Adding widgets](https://github.com/LuisGamas/kreator_frame/wiki/Adding-widgets)
+## ❤️ Community & Support
+Dedicated to all creators who wish to simplify their distribution process. Please ensure you respect the project's license in your derivatives.
 
-1. [Change the name of the package](https://github.com/LuisGamas/kreator_frame/wiki/Change-the-name-of-the-package)
-
-1. [Change the name of the app](https://github.com/LuisGamas/kreator_frame/wiki/Change-the-name-of-the-app)
-
-1. [Change the app icon](https://github.com/LuisGamas/kreator_frame/wiki/Change-the-app-icon)
-
-1. [Change the splash screen](https://github.com/LuisGamas/kreator_frame/wiki/Change-the-splash-screen)
-
-1. [Running the Project for testing](https://github.com/LuisGamas/kreator_frame/wiki/Running-the-Project-for-testing)
-
-1. [Build and release an Android app](https://github.com/LuisGamas/kreator_frame/wiki/Build-and-release-an-Android-app)
+* [Support and Demo](Support-and-Demo) — Try the live app and support the developer.
 

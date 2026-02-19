@@ -1,18 +1,31 @@
-### Prerequisites:
+# Installation and Setup
 
- - Ensure you have Flutter and Dart installed on your system. If not, follow the official installation instructions [here](https://docs.flutter.dev/get-started/install).
- - Make sure you have an editor or IDE compatible with Flutter, either Visual Studio Code or its alternatives or Android Studio.
+Follow these steps to set up the development environment and get the project running on your local machine.
 
+### 📋 Prerequisites
 
-> [!NOTE]
-> _I prefer to use Visual Studio Code so in these instructions you will find that I always mention this editor but you can use the IDE or editor of your choice._
+Before you begin, ensure you have the following installed:
+* **Flutter SDK**: Use the [Official Flutter Installation Guide](https://docs.flutter.dev/get-started/install).
+* **IDE**: [Visual Studio Code](https://code.visualstudio.com/) (recommended) with Flutter & Dart extensions, or [Android Studio](https://developer.android.com/studio).
+* **Git**: To clone the repository.
 
-### Importing into Visual Studio Code:
+---
 
- - Clone or download the repository to your local machine.
- - Open Visual Studio Code.
- - Click on the "File" menu, then select "Open Folder" and choose the project folder.
- - Once the project is opened, you'll be prompted to get the dependencies. If not, you can manually run `flutter pub get` in the terminal within Visual Studio Code to update the project dependencies.
+### 📥 Getting the Project
 
- > [!NOTE]
-> If you are going to use the terminal to configure your project make sure you are in the correct path, something like this: C:\\...\\...\\...\\...\\...\\kreator_frame> 
+1. **Clone the Repository**:
+   Open your terminal and run:
+   ```bash
+   git clone https://github.com/LuisGamas/kreator_frame.git
+   ```
+2. **Open in VS Code**:
+   * Launch VS Code.
+   * Go to `File > Open Folder...` and select the `kreator_frame` directory.
+3. **Install Dependencies**:
+   VS Code should automatically prompt you to run `flutter pub get`. If not, open the integrated terminal (`Ctrl + ~`) and run:
+   ```bash
+   flutter pub get
+   ```
+
+> [!TIP]
+> Always ensure your terminal path is correctly pointing to the project root (e.g., `.../kreator_frame>`) before running any commands.

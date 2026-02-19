@@ -1,21 +1,36 @@
-> [!IMPORTANT]
-> I recommend using .png images for your app icons, this ensures good quality of the app icon.
+# Change App Icon
 
-By default, the app requires an icon (512 x 512 pixels) to display correctly in both the Google Play Store and the phone launcher, this icon is located in the `assets/logo/` folder, ***for the app to take your icons correctly make sure you replace the existing icons with the new icons using exactly the same name.***
+Branding your application with a custom icon is essential. The project uses a tool to automate the generation of all necessary icon sizes for Android.
 
-1. Go to -> https://icon.kitchen.
-   - Change the icon type to **image** and select your icon.
-   - Select and configure your icon to your liking and select **download**. I recommend using a solid color background, as it will be used within the app, on the phone launcher, and will be visible every time you launch it.
-   - Go to your download directory and extract the compressed file with your new icon.
-   - Go into the folder of the extracted file, then go into the **android** folder and replace the name of the **play_store_512** icon with **app_logo**.
-2. Replace the `app_logo.png` icon ***with your new icon***.
+### 🎨 Preparing the Icon
 
-To change the application icon you must make sure you have the images correctly placed and named as indicated in previous steps, otherwise it will not come out as expected.
+1.  **Generate Assets**:
+    *   Visit [Icon Kitchen](https://icon.kitchen).
+    *   Upload your image (ensure it is at least **512x512 pixels** for high quality).
+    *   Download the generated ZIP file.
+2.  **Rename & Replace**:
+    *   Extract the ZIP file.
+    *   In the extracted folder, go to the `android` directory and find the `play_store_512.png` file.
+    *   Rename it to `app_logo.png`.
+    *   Replace the existing `app_logo.png` inside your project's `assets/logo/` folder.
 
-After setting up the configuration, all that is left to do is run the package.
-```
+---
+
+### ⚙️ Generating Icons
+
+Once you have replaced the source image, run these commands in your terminal:
+
+```bash
 flutter pub get
 flutter pub run flutter_launcher_icons
 ```
+
+---
+
+### 💡 Pro Tips
+
+> [!IMPORTANT]
+> Always use **.png** format for your icons to ensure transparency and high resolution. We recommend using a solid background color as it integrates better with many Android launchers.
+
 > [!NOTE]
-> More info -> https://docs.flutter.dev/deployment/android or -> https://pub.dev/packages/flutter_launcher_icons 
+> For more information, visit the [Flutter Deployment Guide](https://docs.flutter.dev/deployment/android) or the [flutter_launcher_icons package](https://pub.dev/packages/flutter_launcher_icons).

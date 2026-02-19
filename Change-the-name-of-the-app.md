@@ -1,12 +1,23 @@
-By default the name of the app (the name visible in the launcher) is `Kreator Frame`, this name must be changed in order to publish your app in the Google Play Store.
+# Change App Name
 
-To change the name of the application you must execute the following command
+The app name is the label that users see under the icon on their phone's home screen and in the launcher. By default, it is set to `Kreator Frame`.
+
+### 📝 How to Rename the App
+
+Run the following command in your terminal:
+
+```bash
+flutter pub run rename_app:main all="My New App Name"
+```
+
+*Replace `"My New App Name"` with your preferred title.*
+
+---
+
+### 💡 Recommendation
+
 > [!WARNING]
-> Don't use a name that's too big or it could overwhelm the design of the app.
-```
-flutter pub run rename_app:main all="My App Name"
-```
-Where ```My App Name``` is the new name for the app
+> Choose a name that isn't too long. Very long names may be truncated by the Android system or could affect the visual layout of the dashboard.
 
 > [!NOTE]
-> More info -> https://pub.dev/packages/rename_app
+> For more details, see the [rename_app package on pub.dev](https://pub.dev/packages/rename_app).

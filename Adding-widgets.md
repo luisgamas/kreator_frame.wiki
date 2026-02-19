@@ -1,10 +1,22 @@
+# Adding Widgets and Wallpapers
 
-### Widgets
+To showcase your Kustom creations in the dashboard, you must place your exported files in the specific asset directories within the project.
 
-To add your widgets you need to have them already exported to a local or USB folder, the path where you should put your widgets is `android/app/src/main/assets/`
+### 📁 Directory Paths
 
- - Inside the `widgets` folder you must add all your **.kwgt** files.
- - Inside the `wallpapers` folder you must add all your **.klwp** files.
+Place your exported files in the following path:
+`android/app/src/main/assets/`
+
+Inside that directory, use the following subfolders:
+*   **KWGT (Widgets)**: Add your `.kwgt` files to the `widgets/` folder.
+*   **KLWP (Wallpapers)**: Add your `.klwp` files to the `wallpapers/` folder.
+
+---
+
+### ⚠️ Important Notes
+
+*   **Cleanup**: If you only plan to provide one type of content (e.g., only widgets), you should delete the sample files included in the project but **keep the parent folders** (`widgets/` or `wallpapers/`).
+*   **Exporting**: Ensure your widgets/wallpapers are exported from the Kustom app before moving them to these folders.
 
 > [!WARNING]
-> ***If you are only going to add one of the two types of widgets then you should delete the widgets included in the project but keep the parent folder (`widgets` or `wallpapers`).***
+> Do not delete the `widgets` or `wallpapers` folders themselves. The app expects these directories to exist, even if they are empty.
