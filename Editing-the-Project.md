@@ -10,8 +10,8 @@ The project uses environment variables to manage sensitive data and external lin
 2.  **Create your .env**: Copy and paste `.env.template` in the same directory and rename the copy to `.env`.
 3.  **Fill the Data**: Open the `.env` file and provide your information for each variable.
 
-    > [!TIP]
-    > If you don't want to include a specific social network or wallpaper source, set its value to `NA`.
+> [!TIP]
+> If you don't want to include a specific social network or wallpaper source, set its value to `NA`.
 
 ---
 
