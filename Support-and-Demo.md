@@ -5,13 +5,14 @@
 If you find this dashboard useful and would like to support its ongoing development, maintenance, and updates, consider making a donation. Your support helps keep this project open-source and free for everyone!
 
 <div align="center">
-  <br>
-  <a href="https://www.buymeacoffee.com/luisgamas">
-    <img src="https://raw.githubusercontent.com/LuisGamas/buttons-design/main/buy-me-a-coffe.png" width="300" alt="Buy Me a Coffee" />
+  <a href="https://sink.gamas.workers.dev/buymeacoffee" style="margin: 0 15px;">
+    <img src="https://raw.githubusercontent.com/LuisGamas/buttons-design/main/buy_me_a_coffe/buy_me_a_coffe_fill.png" width="220" alt="Buy Me a Coffee" />
   </a>
-  <br><br>
-  <a href="https://www.paypal.com/donate/?hosted_button_id=NYCR5M6QHZ7JC">
-    <img src="https://raw.githubusercontent.com/LuisGamas/buttons-design/main/paypal_donations.png" width="300" alt="Donate via PayPal" />
+  <a href="https://sink.gamas.workers.dev/paypal-donations" style="margin: 0 15px;">
+    <img src="https://raw.githubusercontent.com/LuisGamas/buttons-design/main/paypal/paypal_fill.png" width="220" alt="Donate via PayPal" />
+  </a>
+  <a href="https://sink.gamas.workers.dev/github-sponsor" style="margin: 0 15px;">
+    <img src="https://raw.githubusercontent.com/LuisGamas/buttons-design/main/github_sponsor/github_sponsor_fill.png" width="220" alt="Sponsor on GitHub" />
   </a>
   <br>
   <p><i>Your support is truly appreciated! 🎉</i></p>
