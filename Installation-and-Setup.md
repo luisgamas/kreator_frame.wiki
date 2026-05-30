@@ -16,7 +16,7 @@ Before you begin, ensure you have the following installed:
 1. **Clone the Repository**:
    Open your terminal and run:
    ```bash
-   git clone https://github.com/LuisGamas/kreator_frame.git
+   git clone https://github.com/luisgamas/kreator_frame.git
    ```
 2. **Open in VS Code**:
    * Launch VS Code.
